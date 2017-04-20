@@ -2,12 +2,14 @@
 Service Oriented Architecture (SOA) supposes one big application is split to multiple independent web services – WS1, WS2, WS3 … WSN. The web services could be hosted on multiple servers. Some of the web services could be hosted together, another could be single on their host.
 
 **SOA based application:**
-![SOA](https://goo.gl/photos/dYj8HWESTeQw3YK98)
+
+![SOA app](https://2.bp.blogspot.com/-MGMTY-xrzEA/WPicJkNxQLI/AAAAAAAAAeI/BxNPNcWZTe8_RzidKqhllK3wcgSP_WCngCLcB/s640/SOA%2Bbased%2Bapplication.png)
 
 The services needs to call to each other. E.g. WS1 need to call WS2. First we need to check whether the WS2 is available under the same JVM where WS1 exists. If not we need to do something like this.
 
 **Remote call chain:**
-![chain](https://goo.gl/photos/DVpXHC6wUCsRpKiW6)
+
+![chain](https://1.bp.blogspot.com/-TM78fr0hFXs/WPicJo6m86I/AAAAAAAAAeE/fA2NIV-n1PEIAWHEd0-3o7PeuegFQn9KgCLcB/s640/Remote%2Bcall%2Bchain.png)
 
 Then continue with the obtained results.
 To make it easier and simplify the calls for developers the library adds a way to wrap such calls in a proxy (where remote calls are necessary) or call web service directly if implementation is available locally.
